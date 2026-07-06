@@ -1,0 +1,1 @@
+{"error":"Azure endpoint format looks invalid","details":"AZURE_OPENAI_ENDPOINT should usually look like https://<resource>.openai.azure.com/ and must match the resource that issued AZURE_OPENAI_API_KEY."}
