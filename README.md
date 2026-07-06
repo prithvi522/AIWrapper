@@ -1,4 +1,7 @@
-﻿# AI Resume Scanner (Vite + React)
+# AIWrapper
+Vite + React AI resume scanner featuring weighted, explainable ATS-style scoring. Securely processes PDF/DOCX resumes (with OCR) against job descriptions via a serverless proxy to Azure OpenAI.
+
+# AI Resume Scanner (Vite + React)
 
 Weighted, explainable ATS-style scoring with hard rejects and mobile-friendly flow.
 
